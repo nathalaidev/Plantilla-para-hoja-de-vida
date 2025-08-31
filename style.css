@@ -1,0 +1,279 @@
+/* Reset básico */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Arial', sans-serif;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Encabezado */
+.hero {
+  position: relative;
+  height: 70vh;
+  background: url('https://images.unsplash.com/photo-1504691342899-8d2d2d8a27b4?auto=format&fit=crop&w=1950&q=80') no-repeat center/cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  
+}
+.hero .overlay {
+  position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0, 24, 72, 0.7);
+}
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+.hero h1 {
+  font-size: 3rem;
+  letter-spacing: 2px;
+}
+.hero p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+}
+.profile {
+  margin-top: 20px;
+  width: 140px; height: 140px;
+  border-radius: 50%;
+  border: 4px solid white;
+}
+
+/* Secciones */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+.section h2 {
+  margin-bottom: 40px;
+  font-size: 2rem;
+  color: #001848;
+}
+.gray { background: #f4f4f9; }
+
+/* Tarjetas de experiencia */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  flex: 1;
+  max-width: 300px;
+}
+
+/* Aptitudes estilo nube */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+.skill {
+  padding: 10px 20px;
+  background: #001848;
+  color: white;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+.skill.big {
+  font-size: 1.2rem;
+  background: #004080;
+}
+
+/* Info + Contacto */
+.info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+  align-items: flex-start;
+}
+.info-box {
+  flex: 1;
+  min-width: 280px;
+}
+.info-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.info-box input, .info-box textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.info-box button {
+  padding: 10px;
+  border: none;
+  background: #001848;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.info-box button:hover { background: #004080; }
+
+/* Footer */
+.footer {
+  background: #001848;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Carrusel */
+.carousel {
+  position: relative;
+}
+.carousel-container {
+  overflow: hidden;
+  position: relative;
+}
+.carousel-item {
+  display: none;
+  animation: fade 0.8s;
+}
+.carousel-item.active {
+  display: block;
+}
+@keyframes fade {
+  from {opacity: 0.4;}
+  to {opacity: 1;}
+}
+
+/* Botones flechas */
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,24,72,0.7);
+  color: white;
+  border: none;
+  font-size: 2rem;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+.carousel-btn:hover {
+  background: rgba(0,24,72,1);
+}
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* Indicadores */
+.carousel-indicators {
+  text-align: center;
+  margin-top: 15px;
+}
+.dot {
+  height: 12px;
+  width: 12px;
+  margin: 0 5px;
+  background: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+}
+.dot.active { background: #001848; }
+
+/* Descripción */
+.about {
+  max-width: 700px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  text-align: center;
+}
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Encabezado */
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url("multimedia/fondo.jpg") center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+/* Oscurecer fondo */
+.hero .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 1;
+}
+
+/* Contenido principal */
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+.hero-content h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+.hero-content p {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  letter-spacing: 2px;
+  color: #cfd8e3;
+}
+
+/* Foto perfil */
+.profile {
+  margin-top: 30px;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 5px solid white;
+  object-fit: cover;
+  position: relative;
+  top: 50px; /* Hace que sobresalga hacia abajo */
+  background: white;
+}
+
+/* Navbar */
+.navbar {
+  position: absolute;
+  top: 20px;
+  left: 0;
+  width: 100%;
+  padding: 0 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 3;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.navbar .btn-cv {
+  border: 1px solid white;
+  padding: 8px 18px;
+  transition: 0.3s;
+}
+.navbar .btn-cv:hover {
+  background: white;
+  color: black;
+}
